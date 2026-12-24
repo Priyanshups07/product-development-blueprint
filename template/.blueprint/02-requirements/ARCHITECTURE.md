@@ -1,0 +1,12 @@
+# Architecture
+Status: draft | PRD version: [ ]
+- Stack and rationale; alternatives: [ ]
+- Components and boundaries: [ ]
+- Data model, ownership, retention and migrations (or N/A with reason): [ ]
+- API contracts and errors (or N/A): [ ]
+- Authentication, authorization, secrets and trust boundaries: [ ]
+- Hosting, environments, configuration and rollback: [ ]
+- Scalability, reliability and observability needs: [ ]
+- Verification commands and test strategy: [ ]
+- Decision log (ID, alternatives, reason, approver): [ ]
+- Approval: [ ]
