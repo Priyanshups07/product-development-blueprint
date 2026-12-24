@@ -5,7 +5,7 @@ Compare matched tasks with and without blueprint, same tool/model, environment a
 ## Live-Tool & Local Verification Runs
 | Run | Condition | Tool/version/model | Task | Minutes | Input/output tokens | Tests passed/total | Defects | Rework | Duplication | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
-| R-01 | Blueprint (`template/`) | Antigravity (explicit read) | `examples/sample-project` task-list core | Unavailable | Unavailable | 7/7 | 0 | 0 | None observed | `cp -R template/.` init verified; `AGENTS.md` and 3 `SKILL.md` files read explicitly; `python3 -m unittest -v test_task_list.py` passed (`0.000s`). |
+| R-01 | Blueprint (`template/`) | Antigravity (explicit read) | `examples/sample-project` task-list core & audit-first live integration trial | Unavailable | Unavailable | 7/7 | 0 | 0 | None observed | `cp -R template/.` init and audit-first integration verified; `AGENTS.md` and 3 `SKILL.md` files read explicitly; `python3 -m unittest -v test_task_list.py` passed (`0.000s`). |
 | R-02 | Baseline (no blueprint) | Antigravity | Task-list core | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Not run; single-session environment cannot provide independent matched baseline/treatment operator timing. |
 | R-03 | Blueprint | Codex | Task-list core | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable in current environment (no Codex CLI/session). |
 | R-04 | Blueprint | Claude Code | Task-list core | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable | Unavailable in current environment (no Claude Code CLI/session). |
