@@ -84,6 +84,25 @@ Review the proposed requirements, architecture and tasks. Approve one task at a 
 
 For a new session, use the same prompt after approving the next task. Review the release checklist before approving deployment.
 
+### 5. One-prompt integration for existing projects
+
+For an existing codebase, use an audit-first workflow before making any code changes:
+
+```mermaid
+flowchart LR
+    A["Copy repository URL & prompt"] --> B["Paste into AI code editor"]
+    B --> C["Integrate Blueprint safely"]
+    C --> D["Analyze existing codebase"]
+    D --> E["Generate PROJECT_REVIEW.md"]
+    E --> F["Generate PLAN.md"]
+    F --> G["Wait for user approval"]
+    G --> H["Start phase-wise improvements"]
+```
+
+Copy and paste this prompt into your AI coding editor:
+
+> Integrate the Product Development Blueprint from `https://github.com/Priyanshups07/product-development-blueprint` into this existing project without overwriting existing files, rules, or configuration. Read `AGENTS.md` and `.agents/skills/implementation-review/SKILL.md`. Analyze the existing codebase, architecture, bugs, security risks, and missing requirements. Generate `PROJECT_REVIEW.md` with evidence-based findings and `PLAN.md` with prioritized, phase-wise actionable checkboxes. Wait for my approval before modifying any application code.
+
 ## Example: build a portfolio website
 
 Imagine you want a personal website with Home, About, Projects and Contact sections. This is an illustrative walkthrough, not a bundled or tested website.
